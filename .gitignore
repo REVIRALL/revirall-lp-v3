@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build / generated
+node_modules/
+dist/
+.cache/
+_chunk*.png
+_full.png
+package-lock.json
+package.json
+
+# Local screenshots / scratch
+_screenshot-*.png
+_scratch/
